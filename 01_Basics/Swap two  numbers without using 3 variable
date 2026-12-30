@@ -1,1 +1,15 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+   cout<<"Before Swapping numbers : ";
+   int num1,num2;
+   cin>>num1>>num2;
+ 
+    num1=num1+num2;
+    num2=num1-num2;
+    num1=num1-num2;
+    
+     cout<<"After Swapping numbers : ";
+     cout<<num1<<" "<<num2;
 
+}
