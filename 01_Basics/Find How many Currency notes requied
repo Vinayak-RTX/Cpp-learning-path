@@ -1,1 +1,23 @@
 
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+   int Ammount ;
+   cin>>Ammount;
+    int rem1=Ammount%500;  //286
+    int   Ammount1=Ammount/500; //3
+
+      int rem2=rem1%100;  // 86
+      int Ammount2=rem1/100; //2
+
+  int rem3=rem2%10;       //6
+  int Ammount3=rem2/10;   //8
+ 
+    int rem4=rem3%1;   //0
+  int Ammount4=rem3/1;   //6
+
+  cout<<"500 notes = "<<Ammount1<<endl;
+  cout<<"100 notes = "<<Ammount2<<endl;
+  cout<<"10 notes = "<<Ammount3<<endl;
+  cout<<"1 notes = "<<Ammount4<<endl;
+}
